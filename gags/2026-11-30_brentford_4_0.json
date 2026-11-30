@@ -1,0 +1,8 @@
+{"name":"2026-11-30_brentford_4_0","frames_dir":"assets/frames/2026-11-30","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Pochettino's first home game\nOld Trafford, hope is high","motion":"zoomin","sfx":[{"name":"cheer","at":0.3,"gain":0.5}]},
+{"img":"s2","dur":6,"caption":"Wilson scores 19' and 32'\nBrentford 2-0 up","motion":"punch","sfx":[{"name":"whoosh","at":0.3,"gain":0.6},{"name":"surprised","at":2.5,"gain":0.6}]},
+{"img":"s3","dur":5.5,"caption":"Ajer 82', Schade 90+2'\nFirst Brentford win here since 1937","motion":"climb","sfx":[{"name":"chant","at":0.2,"gain":0.5},{"name":"sob","at":3,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"4-0 for Liverpool, then 4-0 Brentford\nUnited are 19th","motion":"drop","sfx":[{"name":"trombone","at":0.5,"gain":0.7},{"name":"laugh","at":3.5,"gain":0.6}]}],
+"end_card":{"title":"StashBaller","sub":"Man Utd 0-4 Brentford","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":22,"bpm":120}}
