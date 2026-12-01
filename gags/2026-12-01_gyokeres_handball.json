@@ -1,0 +1,9 @@
+{"name":"2026-12-01_gyokeres_handball","frames_dir":"assets/frames/2026-12-01","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"Arsenal 2-2 Man City\nStoppage time, Emirates","motion":"zoomin","sfx":[{"name":"drumroll","at":0.5,"gain":0.5}]},
+{"img":"s2","dur":6,"caption":"90+ min: Gvardiol heads it...\nGyokeres' ARM saves it","motion":"punch","sfx":[{"name":"pops","at":1.0,"gain":0.7},{"name":"surprised","at":1.2,"gain":0.7}]},
+{"img":"s3","dur":6,"caption":"VAR: no penalty.\nCity absolutely fuming","motion":"climb","sfx":[{"name":"scream","at":0.8,"gain":0.7},{"name":"horn","at":2.0,"gain":0.5}]},
+{"img":"s4","dur":6,"caption":"Plot twist: one fan\nwon £1 MILLION off it","motion":"drop","sfx":[{"name":"ding","at":0.5,"gain":0.7},{"name":"cheer","at":1.0,"gain":0.7},{"name":"trombone","at":3.0,"gain":0.5}]}
+],
+"end_card":{"title":"StashBaller","sub":"Arsenal 2-2 Man City","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":23,"bpm":120}}
