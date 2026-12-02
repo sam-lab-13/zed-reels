@@ -1,0 +1,8 @@
+{"name":"2026-12-02_wilcox_out","frames_dir":"assets/frames/2026-12-02","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Man Utd: 19th, 8 points\n10 league games without a win","motion":"slow","sfx":[{"name":"sting","at":0.3,"gain":0.6},{"name":"sob","at":2.5,"gain":0.5}]},
+{"img":"s2","dur":5.5,"caption":"Pochettino's first 2 games:\n4-0 Liverpool, 4-0 Brentford","motion":"punch","sfx":[{"name":"surprised","at":0.4,"gain":0.6},{"name":"pain","at":3,"gain":0.5}]},
+{"img":"s3","dur":5.5,"caption":"Fans protest, abuse at his home\nDirector Jason Wilcox is OUT","motion":"zoomin","sfx":[{"name":"chant","at":0.2,"gain":0.5},{"name":"whoosh","at":3.5,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"Ratcliffe: hiring another one?\nRevolving door never stops","motion":"drop","sfx":[{"name":"trombone","at":2.5,"gain":0.7},{"name":"laugh","at":3.5,"gain":0.5}]}],
+"end_card":{"title":"StashBaller","sub":"Wilcox out, United 19th","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":21.5,"bpm":120}}
