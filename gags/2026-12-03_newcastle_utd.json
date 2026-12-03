@@ -1,0 +1,8 @@
+{"name":"2026-12-03_newcastle_utd","frames_dir":"assets/frames/2026-12-03","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Newcastle v Man Utd, St James'\nUnited: 10 league games no win","motion":"zoomin","sfx":[{"name":"drumroll","at":0.5,"gain":0.5}]},
+{"img":"s2","dur":6,"caption":"30': Barnes runs through\n1-0, defence asleep again","motion":"punch","sfx":[{"name":"whoosh","at":0.3,"gain":0.6},{"name":"confused","at":2.5,"gain":0.7}]},
+{"img":"s3","dur":6,"caption":"85': Cunha gives it away\nBarnes again. 2-0","motion":"drop","sfx":[{"name":"scream","at":0.5,"gain":0.6},{"name":"pain","at":3,"gain":0.6}]},
+{"img":"s4","dur":5.5,"caption":"88': Shaw heads it in. 2-1\nWinless in 11. Bottom three","motion":"slow","sfx":[{"name":"cheer","at":0.2,"gain":0.5},{"name":"sob","at":2,"gain":0.7},{"name":"trombone","at":3.5,"gain":0.7}]}],
+"end_card":{"title":"StashBaller","sub":"Newcastle 2-1 Man Utd","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":22,"bpm":120}}
