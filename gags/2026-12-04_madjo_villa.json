@@ -1,0 +1,8 @@
+{"name":"2026-12-04_madjo_villa","frames_dir":"assets/frames/2026-12-04","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"Villa: 0 wins in 7 games\nEmery is losing his hair","motion":"slow","sfx":[{"name":"sob","at":0.5,"gain":0.6}]},
+{"img":"s2","dur":6,"caption":"7' Everton lead through O'Brien\nSuzuki flaps at the corner","motion":"punch","sfx":[{"name":"whoosh","at":0.2,"gain":0.6},{"name":"trombone","at":2.5,"gain":0.6}]},
+{"img":"s3","dur":5.5,"caption":"74' Emery sends on Madjo, 17\nHe's built like a bouncer","motion":"zoomin","sfx":[{"name":"drumroll","at":0.5,"gain":0.6},{"name":"confused","at":3,"gain":0.5}]},
+{"img":"s4","dur":7,"caption":"75' BACK-HEEL WINNER\n54 seconds after coming on!","motion":"drop","sfx":[{"name":"ding","at":0.3,"gain":0.6},{"name":"cheer","at":0.6,"gain":0.8},{"name":"scream","at":1.5,"gain":0.5}]}],
+"end_card":{"title":"StashBaller","sub":"Aston Villa 2-1 Everton","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":23.5,"bpm":120}}
