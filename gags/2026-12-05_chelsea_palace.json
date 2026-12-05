@@ -1,0 +1,8 @@
+{"name":"2026-12-05_chelsea_palace","frames_dir":"assets/frames/2026-12-05","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"Palace lead at Chelsea 1-0\nMateta pounces on a Martinez fumble","motion":"zoomin","sfx":[{"name":"laugh","at":2.5,"gain":0.6},{"name":"boing","at":3,"gain":0.6}]},
+{"img":"s2","dur":6,"caption":"90 minutes gone, Chelsea 0-1 down\nAlonso is losing it","motion":"slow","sfx":[{"name":"drumroll","at":0.5,"gain":0.6},{"name":"sob","at":3,"gain":0.5}]},
+{"img":"s3","dur":6,"caption":"94' Colwill sweeps it in. 1-1!\nPalace can't believe it","motion":"punch","sfx":[{"name":"whoosh","at":0.3,"gain":0.6},{"name":"cheer","at":1.5,"gain":0.7},{"name":"scream","at":2,"gain":0.5}]},
+{"img":"s4","dur":6,"caption":"96' ESTEVAO WINS IT. 2-1 Chelsea\nThomas Frank is crying","motion":"drop","sfx":[{"name":"roar","at":0.5,"gain":0.7},{"name":"trombone","at":3.5,"gain":0.7},{"name":"sob","at":4,"gain":0.5}]}],
+"end_card":{"title":"StashBaller","sub":"Chelsea 2-1 Palace","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":25,"bpm":120}}
