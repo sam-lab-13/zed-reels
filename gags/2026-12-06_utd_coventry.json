@@ -1,0 +1,8 @@
+{"name":"2026-12-06_utd_coventry","frames_dir":"assets/frames/2026-12-06","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"Fans block the United bus\nKick-off delayed 95 minutes","motion":"slow","sfx":[{"name":"chant","at":0.3,"gain":0.5},{"name":"confused","at":3.5,"gain":0.6}]},
+{"img":"s2","dur":6,"caption":"Cunha 8' and 10'\nUnited 2-0 up in 10 minutes","motion":"punch","sfx":[{"name":"cheer","at":0.3,"gain":0.7},{"name":"whoosh","at":3,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"Fernandes 30': 3-0\nPochettino: poker face","motion":"zoomin","sfx":[{"name":"roar","at":0.3,"gain":0.6},{"name":"ding","at":4,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"Won 3-1 vs Coventry\nFirst league win in 97 days","motion":"drop","sfx":[{"name":"sob","at":0.5,"gain":0.5},{"name":"trombone","at":3.5,"gain":0.6}]}],
+"groove":{"start":0.2,"end":23,"bpm":120},
+"end_card":{"title":"StashBaller","sub":"Man Utd 3-1 Coventry","dur":2.5,"color":[200,20,30]}}
