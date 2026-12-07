@@ -1,0 +1,8 @@
+{"name":"2026-12-07_spurs_arsenal","frames_dir":"assets/frames/2026-12-07","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"North London derby\nSpurs v Arsenal, Sunday","motion":"slow","sfx":[{"name":"chant","at":0.3,"gain":0.5},{"name":"drumroll","at":3,"gain":0.5}]},
+{"img":"s2","dur":6,"caption":"Kudus 37': acrobatic volley\nSpurs 1-0 up!","motion":"punch","sfx":[{"name":"cheer","at":0.3,"gain":0.7},{"name":"whoosh","at":3,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"Rice free-kick, Gabriel 74'\nHeaded in. 1-1","motion":"zoomin","sfx":[{"name":"roar","at":2.5,"gain":0.7},{"name":"sting","at":3,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"Spurs: 9 derbies, no win\nDe Zerbi: 'building the soul'","motion":"drop","sfx":[{"name":"sob","at":0.5,"gain":0.6},{"name":"trombone","at":3,"gain":0.7}]}],
+"end_card":{"title":"StashBaller","sub":"Spurs 1-1 Arsenal","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":25.5,"bpm":120}}
