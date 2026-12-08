@@ -1,0 +1,8 @@
+{"name":"2026-12-08_chelsea_liverpool","frames_dir":"assets/frames/2026-12-08","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"Stamford Bridge, Saturday.\nChelsea vs Liverpool.","motion":"zoomin","sfx":[{"name":"ding","at":0.3,"gain":0.6},{"name":"chant","at":1,"gain":0.4}]},
+{"img":"s2","dur":6,"caption":"Chelsea 3-0 Liverpool.\nPalmer in the mood.","motion":"punch","sfx":[{"name":"cheer","at":0.5,"gain":0.6},{"name":"whoosh","at":0.2,"gain":0.5}]},
+{"img":"s3","dur":6,"caption":"Van Dijk kicks Welbeck's foot.\nNo penalty. Lucky.","motion":"slow","sfx":[{"name":"surprised","at":1,"gain":0.6},{"name":"boing","at":3,"gain":0.5}]},
+{"img":"s4","dur":6,"caption":"Barcola sent off.\nLiverpool's worst of the season.","motion":"drop","sfx":[{"name":"scream","at":1,"gain":0.6},{"name":"trombone","at":3.5,"gain":0.7}]}],
+"end_card":{"title":"StashBaller","sub":"Chelsea 3-0 Liverpool","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":25,"bpm":120}}
