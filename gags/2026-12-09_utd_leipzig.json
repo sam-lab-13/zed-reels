@@ -1,0 +1,8 @@
+{"name":"2026-12-09_utd_leipzig","frames_dir":"assets/frames/2026-12-09","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"Old Trafford, Champions League.\nUtd vs RB Leipzig.","motion":"zoomin","sfx":[{"name":"ding","at":0.3,"gain":0.6},{"name":"chant","at":1,"gain":0.4}]},
+{"img":"s2","dur":6,"caption":"33' Mount fires United 1-0.\nAgainst the run of play!","motion":"punch","sfx":[{"name":"cheer","at":0.5,"gain":0.6},{"name":"whoosh","at":0.2,"gain":0.5}]},
+{"img":"s3","dur":6,"caption":"Leipzig hit the woodwork twice.\nNusa. Gruda. Pain.","motion":"slow","sfx":[{"name":"pain","at":1,"gain":0.6},{"name":"boing","at":3,"gain":0.5}]},
+{"img":"s4","dur":6,"caption":"63' Baku equalises 1-1.\nThrough Lammens' legs. Classic.","motion":"drop","sfx":[{"name":"scream","at":1,"gain":0.6},{"name":"trombone","at":3.5,"gain":0.7}]}],
+"end_card":{"title":"StashBaller","sub":"Man Utd 1-1 RB Leipzig","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":25,"bpm":120}}
