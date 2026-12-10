@@ -1,0 +1,8 @@
+{"name":"2026-12-10_mbappe_arsenal","frames_dir":"assets/frames/2026-12-10","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"Emirates Stadium, Champions League.\nArsenal vs Real Madrid.","motion":"zoomin","sfx":[{"name":"ding","at":0.3,"gain":0.6},{"name":"chant","at":1,"gain":0.4}]},
+{"img":"s2","dur":6,"caption":"2' Mbappe scores. 4' Diomande.\nArsenal 0-2 down in 4 mins.","motion":"punch","sfx":[{"name":"whoosh","at":0.2,"gain":0.5},{"name":"surprised","at":1,"gain":0.6},{"name":"cheer","at":2,"gain":0.5}]},
+{"img":"s3","dur":6,"caption":"19' Mbappe leaves Konsa on the floor.\nSolo goal. 3-1.","motion":"slow","sfx":[{"name":"boing","at":2,"gain":0.5},{"name":"laugh","at":3,"gain":0.5}]},
+{"img":"s4","dur":6,"caption":"Bellingham makes it 4-2 before half-time.\nSix goals. All in 45 mins.","motion":"drop","sfx":[{"name":"scream","at":1,"gain":0.6},{"name":"trombone","at":3.5,"gain":0.7}]}],
+"end_card":{"title":"StashBaller","sub":"Arsenal 2-4 Real Madrid","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":25,"bpm":120}}
