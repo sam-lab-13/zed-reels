@@ -1,0 +1,8 @@
+{"name":"2026-12-11_rooney_jungle","frames_dir":"assets/frames/2026-12-11","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Rooney WINS I'm A Celebrity\nWeeks in the jungle, bliss","motion":"zoomin","sfx":[{"name":"cheer","at":0.3,"gain":0.6},{"name":"ding","at":0.4,"gain":0.6}]},
+{"img":"s2","dur":5.5,"caption":"Then he's told how Utd got on\nwhile he was away...","motion":"slow","sfx":[{"name":"confused","at":0.5,"gain":0.6},{"name":"drumroll","at":2.0,"gain":0.5}]},
+{"img":"s3","dur":6,"caption":"11 games without a win\n4-0 at Anfield. 19th in the league","motion":"punch","sfx":[{"name":"sting","at":0.3,"gain":0.7},{"name":"scream","at":1.0,"gain":0.5}]},
+{"img":"s4","dur":6,"caption":"\"Estamos em ultimo?\"\nGet me back in the jungle!","motion":"drop","sfx":[{"name":"sob","at":0.5,"gain":0.7},{"name":"trombone","at":2.5,"gain":0.6}]}],
+"groove":{"start":0.2,"end":22,"bpm":120},
+"end_card":{"title":"StashBaller","sub":"Man Utd 19th. Rooney: \"Last?\"","dur":2.5,"color":[200,20,30]}}
