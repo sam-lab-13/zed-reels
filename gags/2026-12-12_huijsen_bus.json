@@ -1,0 +1,8 @@
+{"name":"2026-12-12_huijsen_bus","frames_dir":"assets/frames/2026-12-12","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Arsenal 2-4 Real Madrid\nFour first-half goals. Ouch","motion":"zoomin","sfx":[{"name":"cheer","at":0.3,"gain":0.6},{"name":"whoosh","at":0.2,"gain":0.6}]},
+{"img":"s2","dur":5.5,"caption":"Final whistle. Bus leaves...\nHuijsen is still outside","motion":"drop","sfx":[{"name":"confused","at":1.5,"gain":0.7},{"name":"horn","at":0.5,"gain":0.5}]},
+{"img":"s3","dur":5.5,"caption":"Mourinho gave a day off\nHuijsen took London","motion":"slow","sfx":[{"name":"laugh","at":1.0,"gain":0.7},{"name":"ding","at":0.3,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"Madrid: 'We didn't leave\nhim in London!'","motion":"punch","sfx":[{"name":"laugh","at":0.5,"gain":0.7},{"name":"trombone","at":2.5,"gain":0.6}]}],
+"end_card":{"title":"StashBaller","sub":"Arsenal 2-4 Real Madrid","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":21,"bpm":120}}
