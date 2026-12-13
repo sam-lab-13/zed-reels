@@ -1,0 +1,8 @@
+{"name":"2026-12-13_city_chelsea_og","frames_dir":"assets/frames/2026-12-13","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"20': Colwill heads Chelsea ahead\nat the Etihad","motion":"zoomin","sfx":[{"name":"cheer","at":0.3,"gain":0.6},{"name":"ding","at":0.5,"gain":0.6}]},
+{"img":"s2","dur":5.5,"caption":"52': Haaland equalises.\nIt's a 62' Ndiaye goal next: 2-1 City","motion":"punch","sfx":[{"name":"roar","at":0.3,"gain":0.7},{"name":"whoosh","at":0.1,"gain":0.5}]},
+{"img":"s3","dur":6,"caption":"74' Rogers, 78' Palmer: 3-2 Chelsea\nand the handcuffs come out","motion":"slow","sfx":[{"name":"laugh","at":0.5,"gain":0.6},{"name":"pops","at":2.5,"gain":0.5}]},
+{"img":"s4","dur":6.5,"caption":"84': Martinez drops it on\nColwill's head. OWN GOAL. 3-3","motion":"drop","sfx":[{"name":"drumroll","at":0.2,"gain":0.6},{"name":"screech","at":2.4,"gain":0.6},{"name":"surprised","at":2.6,"gain":0.7},{"name":"trombone","at":4,"gain":0.6}]}],
+"end_card":{"title":"StashBaller","sub":"Man City 3-3 Chelsea","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":22.5,"bpm":120}}
