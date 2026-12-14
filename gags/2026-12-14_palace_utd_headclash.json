@@ -1,0 +1,8 @@
+{"name":"palace_utd_headclash","frames_dir":"assets/frames/2026-12-14","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"35' Mateta fires Palace 1-0\nBottom-two six-pointer","motion":"zoomin","sfx":[{"name":"cheer","at":0.3,"gain":0.6},{"name":"ding","at":0.4,"gain":0.5}]},
+{"img":"s2","dur":6,"caption":"54' Maguire and Heaven\nhead-butt EACH OTHER","motion":"punch","sfx":[{"name":"pain","at":1.5,"gain":0.7},{"name":"boing","at":1.6,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"59' Heaven still dizzy\nMateta makes it 2-0","motion":"drop","sfx":[{"name":"confused","at":0.5,"gain":0.6},{"name":"whoosh","at":2,"gain":0.6},{"name":"surprised","at":3,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"Mbeumo 81' too late. 2-1\nUnited 19th. Poch: 4 losses in 5","motion":"slow","sfx":[{"name":"sob","at":0.5,"gain":0.7},{"name":"trombone","at":3,"gain":0.7}]}],
+"end_card":{"title":"StashBaller","sub":"Palace 2-1 Man Utd","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":22,"bpm":120}}
