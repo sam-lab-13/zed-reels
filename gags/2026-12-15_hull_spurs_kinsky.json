@@ -1,0 +1,8 @@
+{"name":"2026-12-15_hull_spurs_kinsky","frames_dir":"assets/frames/2026-12-15","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"HULL vs SPURS, Monday night\nTigers had 33% possession","motion":"slow","sfx":[{"name":"cheer","at":0.3,"gain":0.5}]},
+{"img":"s2","dur":6,"caption":"10': Kinsky pawed it in\nHull 1-0. Total stinker","motion":"drop","sfx":[{"name":"whoosh","at":0.2,"gain":0.6},{"name":"sob","at":1.5,"gain":0.5}]},
+{"img":"s3","dur":6,"caption":"21': Kudus handles a cross\nPenalty. De Zerbi is raging","motion":"punch","sfx":[{"name":"surprised","at":0.3,"gain":0.6},{"name":"horn","at":1.2,"gain":0.5}]},
+{"img":"s4","dur":6,"caption":"McBurnie scores down the middle\nHull 2-0 Spurs. Final.","motion":"zoomin","sfx":[{"name":"ding","at":0.3,"gain":0.6},{"name":"trombone","at":2.5,"gain":0.6},{"name":"laugh","at":3.5,"gain":0.5}]}],
+"end_card":{"title":"StashBaller","sub":"Hull 2-0 Spurs","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":22,"bpm":120}}
