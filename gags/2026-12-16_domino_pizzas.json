@@ -1,0 +1,8 @@
+{"name":"2026-12-16_domino_pizzas","frames_dir":"assets/frames/2026-12-16","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Palace 1-0 Man Utd\nMateta taps in before HT","motion":"zoomin","sfx":[{"name":"whoosh","at":0.2,"gain":0.6},{"name":"pain","at":3.0,"gain":0.7}]},
+{"img":"s2","dur":5.5,"caption":"Then Heaven gets caught\nMateta again. 2-0","motion":"punch","sfx":[{"name":"screech","at":0.3,"gain":0.6},{"name":"scream","at":2.5,"gain":0.7}]},
+{"img":"s3","dur":6,"caption":"Mbeumo pulls one back\nStill lose 2-1. Pochettino:","motion":"slow","sfx":[{"name":"cheer","at":0.3,"gain":0.5},{"name":"sob","at":3.2,"gain":0.8}]},
+{"img":"s4","dur":6,"caption":"Domino's: 32,969,821 pizzas\nsince United's last clean sheet","motion":"drop","sfx":[{"name":"drumroll","at":0.2,"gain":0.6},{"name":"laugh","at":3.0,"gain":0.8},{"name":"trombone","at":4.5,"gain":0.7}]}],
+"groove":{"start":0.2,"end":22,"bpm":120},
+"end_card":{"title":"StashBaller","sub":"Palace 2-1 Man Utd","dur":2.5,"color":[200,20,30]}}
