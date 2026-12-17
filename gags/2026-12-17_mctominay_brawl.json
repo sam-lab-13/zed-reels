@@ -1,0 +1,8 @@
+{"name":"2026-12-17_mctominay_brawl","frames_dir":"assets/frames/2026-12-17","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Napoli 1-1 Fiorentina\nCup tie, 90+ mins. Cross in...","motion":"zoomin","sfx":[{"name":"drumroll","at":0.3,"gain":0.6}]},
+{"img":"s2","dur":5.5,"caption":"McTominay hurls him down\nthen a headbutt!","motion":"punch","sfx":[{"name":"pain","at":1.5,"gain":0.7},{"name":"surprised","at":3,"gain":0.6}]},
+{"img":"s3","dur":5.5,"caption":"90+4': RED CARD. Both off.\nMcT leaves with a bloody lip","motion":"drop","sfx":[{"name":"screech","at":0.4,"gain":0.6},{"name":"chant","at":2,"gain":0.5}]},
+{"img":"s4","dur":6,"caption":"Fiorentina win 5-4 on pens\nMcT: 'I just wanted the ball'","motion":"slow","sfx":[{"name":"laugh","at":1,"gain":0.7},{"name":"trombone","at":3,"gain":0.6}]}],
+"end_card":{"title":"StashBaller","sub":"Napoli 1-1 Fiorentina (4-5 pens)","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":20,"bpm":120}}
