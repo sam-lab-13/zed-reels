@@ -1,0 +1,8 @@
+{"name":"2026-12-18_haaland_santa","frames_dir":"assets/frames/2026-12-18","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Haaland goes undercover\nas Santa at Trafford Centre","motion":"zoomin","sfx":[{"name":"ding","at":0.3,"gain":0.6}]},
+{"img":"s2","dur":5.5,"caption":"Little Man Utd fan sits\non his lap: 'I support United'","motion":"slow","sfx":[{"name":"surprised","at":0.5,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"Santa Haaland: 'They struggle\na bit, don't they?'","motion":"punch","sfx":[{"name":"laugh","at":0.6,"gain":0.7},{"name":"sting","at":0.3,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"Kid wants him at United.\nUnited: 19th in the league","motion":"drop","sfx":[{"name":"sob","at":0.8,"gain":0.7},{"name":"trombone","at":2.5,"gain":0.6}]}],
+"end_card":{"title":"StashBaller","sub":"Santa Haaland 1-0 Man Utd","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":22,"bpm":120}}
