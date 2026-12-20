@@ -1,0 +1,8 @@
+{"name":"2026-12-20_donnarumma_howler","frames_dir":"assets/frames/2026-12-20","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"Man City 2-0 Hull, 76'\nHaaland header. Easy day.","motion":"zoomin","sfx":[{"name":"cheer","at":0.3,"gain":0.6},{"name":"ding","at":1.0,"gain":0.6}]},
+{"img":"s2","dur":6,"caption":"86': Donnarumma has the ball\nHe thinks. And thinks...","motion":"slow","sfx":[{"name":"drumroll","at":0.5,"gain":0.6},{"name":"confused","at":3.0,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"Pass straight to Ansah. 2-1.\nHull score into an open net","motion":"punch","sfx":[{"name":"screech","at":0.3,"gain":0.6},{"name":"scream","at":1.0,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"5 mins of stoppage time\nMaresca: aged 10 years","motion":"drop","sfx":[{"name":"sob","at":0.5,"gain":0.6},{"name":"trombone","at":3.0,"gain":0.7}]}],
+"end_card":{"title":"StashBaller","sub":"Man City 2-1 Hull","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":25,"bpm":120}}
