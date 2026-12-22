@@ -1,0 +1,9 @@
+{"name":"2026-12-22_villa_chelsea_var","frames_dir":"assets/frames/2026-12-22","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"Alysson scores 9' and 37'\nChelsea 0-2 Villa","motion":"zoomin","sfx":[{"name":"cheer","at":0.3,"gain":0.6},{"name":"ding","at":3.0,"gain":0.6}]},
+{"img":"s2","dur":5.5,"caption":"55': Joao Gomes sent off\nGary Neville: 'extremely soft'","motion":"punch","sfx":[{"name":"surprised","at":0.4,"gain":0.7},{"name":"whoosh","at":0.1,"gain":0.5}]},
+{"img":"s3","dur":6,"caption":"Two Chelsea goals\ndisallowed by VAR","motion":"drop","sfx":[{"name":"scream","at":0.5,"gain":0.6},{"name":"sting","at":3.0,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"64': Alysson red card...\nVAR makes it a yellow","motion":"slow","sfx":[{"name":"drumroll","at":0.2,"gain":0.5},{"name":"trombone","at":3.5,"gain":0.7},{"name":"laugh","at":4.2,"gain":0.6}]}
+],
+"end_card":{"title":"StashBaller","sub":"Chelsea 0-2 Aston Villa","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":22,"bpm":120}}
