@@ -1,0 +1,8 @@
+{"name":"2026-12-23_maguire_dive_sprint","frames_dir":"assets/frames/2026-12-23","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"45+ min: Maguire goes down\nGabriel barely touched him","motion":"drop","sfx":[{"name":"whoosh","at":0.3,"gain":0.6},{"name":"pain","at":1.5,"gain":0.6},{"name":"horn","at":3.5,"gain":0.5}]},
+{"img":"s2","dur":5.5,"caption":"Penalty! Bruno makes it 2-1\nUnited are back in it","motion":"punch","sfx":[{"name":"drumroll","at":0.2,"gain":0.5},{"name":"cheer","at":2.5,"gain":0.6},{"name":"ding","at":2.5,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"90': Arsenal 3-2 up\nMaguire is up front chasing","motion":"zoomin","sfx":[{"name":"chant","at":0.5,"gain":0.5},{"name":"confused","at":3.5,"gain":0.6}]},
+{"img":"s4","dur":6.5,"caption":"92': Maguire SPRINTS back\nbox to box. Saves the day","motion":"climb","sfx":[{"name":"screech","at":0.5,"gain":0.6},{"name":"whoosh","at":1.5,"gain":0.7},{"name":"surprised","at":3.5,"gain":0.6},{"name":"trombone","at":5,"gain":0.5}]}],
+"end_card":{"title":"StashBaller","sub":"Arsenal 3-2 Man Utd","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":24,"bpm":120}}
