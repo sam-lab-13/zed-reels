@@ -1,0 +1,8 @@
+{"name":"2026-12-25_rashford_club","frames_dir":"assets/frames/2026-12-25","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Palace 2-1 Man Utd\nMateta scores twice","motion":"zoomin","sfx":[{"name":"cheer","at":0.3,"gain":0.6},{"name":"sting","at":2.5,"gain":0.6}]},
+{"img":"s2","dur":5.5,"caption":"United bottom at Christmas\nFirst time since 1936","motion":"drop","sfx":[{"name":"sob","at":0.5,"gain":0.6},{"name":"trombone","at":3,"gain":0.6}]},
+{"img":"s3","dur":5.5,"caption":"Hours later: Rashford\nspotted in a Mayfair club","motion":"punch","sfx":[{"name":"surprised","at":0.4,"gain":0.6},{"name":"clicks","at":2,"gain":0.5}]},
+{"img":"s4","dur":6,"caption":"Keane: \"Two fingers to\nthe club and the fans\"","motion":"climb","sfx":[{"name":"scream","at":1,"gain":0.6},{"name":"boing","at":4,"gain":0.6}]}],
+"end_card":{"title":"StashBaller","sub":"Palace 2-1 Man Utd","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":21.5,"bpm":120}}
