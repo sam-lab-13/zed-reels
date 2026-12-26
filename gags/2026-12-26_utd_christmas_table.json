@@ -1,0 +1,8 @@
+{"name":"2026-12-26_utd_christmas_table","frames_dir":"assets/frames/2026-12-26","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Santa visits a Man Utd fan\nChristmas Eve, 24 Dec","motion":"slow","sfx":[{"name":"ding","at":0.3,"gain":0.6}]},
+{"img":"s2","dur":6,"caption":"The gift: a framed PL table\nUnited 20th. 11 pts from 16","motion":"zoomin","sfx":[{"name":"surprised","at":1.0,"gain":0.7},{"name":"sting","at":1.2,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"Goal difference: minus 14\nArsenal top on 37 pts","motion":"drop","sfx":[{"name":"sob","at":0.8,"gain":0.7},{"name":"trombone","at":2.5,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"Pochettino hangs it up\nForest at Old Trafford next","motion":"punch","sfx":[{"name":"laugh","at":0.8,"gain":0.7},{"name":"boing","at":0.5,"gain":0.6}]}],
+"groove":{"start":0.2,"end":22.5,"bpm":120},
+"end_card":{"title":"StashBaller","sub":"Man Utd: bottom at Christmas","dur":2.5,"color":[200,20,30]}}
