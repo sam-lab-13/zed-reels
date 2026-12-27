@@ -1,0 +1,8 @@
+{"name":"2026-12-27_gruev_own_goal","frames_dir":"assets/frames/2026-12-27","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Leeds 0-2 Villa, 28 mins\nGruev wins it near his box","motion":"slow","sfx":[{"name":"ding","at":0.3,"gain":0.6}]},
+{"img":"s2","dur":5.5,"caption":"Blind back-pass from 33 yards\nTrafford is NOT there","motion":"zoomin","sfx":[{"name":"whoosh","at":0.5,"gain":0.6},{"name":"confused","at":2.5,"gain":0.6}]},
+{"img":"s3","dur":5.5,"caption":"28': OWN GOAL. 0-2.\nVilla unbeaten in 13","motion":"punch","sfx":[{"name":"scream","at":1.5,"gain":0.7},{"name":"sting","at":1.0,"gain":0.7}]},
+{"img":"s4","dur":6,"caption":"Emery: thanks for the gift\nGruev: I need a hole","motion":"drop","sfx":[{"name":"laugh","at":0.8,"gain":0.7},{"name":"trombone","at":2.5,"gain":0.7}]}],
+"end_card":{"title":"StashBaller","sub":"Leeds 0-2 Aston Villa","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":20,"bpm":120}}
