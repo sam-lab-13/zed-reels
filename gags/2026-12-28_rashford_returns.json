@@ -1,0 +1,8 @@
+{"name":"2026-12-28_rashford_returns","frames_dir":"assets/frames/2026-12-28","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"United arrive FOUR hours early\nto dodge the protests","motion":"slow","sfx":[{"name":"confused","at":0.5,"gain":0.6},{"name":"clicks","at":2.5,"gain":0.5}]},
+{"img":"s2","dur":5.5,"caption":"47' Tielemans pokes it in\nUnited 1-0 Forest","motion":"zoomin","sfx":[{"name":"whoosh","at":0.2,"gain":0.6},{"name":"cheer","at":2.0,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"51' RASHFORD ROCKET off the post\nFirst goal in 2 years! 2-0","motion":"punch","sfx":[{"name":"roar","at":0.3,"gain":0.7},{"name":"ding","at":0.3,"gain":0.6},{"name":"chant","at":1.5,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"Bottom of the table to safety\nRashford: redemption arc loaded","motion":"climb","sfx":[{"name":"drumroll","at":0.2,"gain":0.5},{"name":"cheer","at":2.0,"gain":0.7},{"name":"sob","at":3.5,"gain":0.4}]}],
+"end_card":{"title":"StashBaller","sub":"Man Utd 2-0 Nottingham Forest","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":22,"bpm":120}}
