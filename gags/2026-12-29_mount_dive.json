@@ -1,0 +1,8 @@
+{"name":"mount_dive","frames_dir":"assets/frames/2026-12-29","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Man Utd 0-0 Forest, 26'\nSleepy first half at Old Trafford","motion":"slow","sfx":[{"name":"chant","at":0.3,"gain":0.5}]},
+{"img":"s2","dur":5.5,"caption":"27': Diomande barely touches Mount\nMount: DEAD. Oscar time.","motion":"drop","sfx":[{"name":"whoosh","at":0.3,"gain":0.6},{"name":"scream","at":1.0,"gain":0.7},{"name":"pain","at":2.5,"gain":0.6}]},
+{"img":"s3","dur":5.5,"caption":"Gary Neville: \"Get up! Shameful!\"\nCalls for a red card for diving","motion":"zoomin","sfx":[{"name":"surprised","at":0.3,"gain":0.7},{"name":"sting","at":1.5,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"Tielemans 47', Rashford 51'. 2-0\nMount still on the floor...","motion":"punch","sfx":[{"name":"cheer","at":0.3,"gain":0.7},{"name":"laugh","at":2.5,"gain":0.7},{"name":"trombone","at":4,"gain":0.6}]}],
+"end_card":{"title":"StashBaller","sub":"Man Utd 2-0 Forest","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":20,"bpm":120}}
