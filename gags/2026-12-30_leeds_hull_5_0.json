@@ -1,0 +1,8 @@
+{"name":"Leeds 5-0 Hull","frames_dir":"assets/frames/2026-12-30","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":6,"caption":"Hull 0-0 Leeds, 5 minutes in\nPenalty. Calvert-Lewin steps up","motion":"zoomin","sfx":[{"name":"drumroll","at":0.5,"gain":0.6},{"name":"ding","at":4.5,"gain":0.6}]},
+{"img":"s2","dur":6,"caption":"5' GOAL! 0-1 Calvert-Lewin\nBall under shirt, thumb in mouth","motion":"punch","sfx":[{"name":"cheer","at":0.2,"gain":0.7},{"name":"laugh","at":2.5,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"Justin 37', Elvedi 40'\nHull 0-3 down at half-time","motion":"slow","sfx":[{"name":"whoosh","at":0.2,"gain":0.6},{"name":"pops","at":3,"gain":0.6},{"name":"sob","at":4,"gain":0.5}]},
+{"img":"s4","dur":6,"caption":"Stach 80' and 87' rockets\nHull 0-5 Leeds. Top four!","motion":"drop","sfx":[{"name":"scream","at":0.5,"gain":0.6},{"name":"trombone","at":4,"gain":0.7}]}],
+"end_card":{"title":"StashBaller","sub":"Hull 0-5 Leeds","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":25,"bpm":120}}
