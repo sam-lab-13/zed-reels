@@ -1,0 +1,8 @@
+{"name":"2026-12-31_fernandes_pogba_pen","frames_dir":"assets/frames/2026-12-31","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Man Utd 1-0 Sunderland\nRashford scores in 2 minutes","motion":"punch","sfx":[{"name":"cheer","at":0.3,"gain":0.7},{"name":"ding","at":0.4,"gain":0.6}]},
+{"img":"s2","dur":5.5,"caption":"25': Maguire goes down\nVAR says penalty. Sure.","motion":"drop","sfx":[{"name":"whoosh","at":0.2,"gain":0.6},{"name":"boing","at":1.0,"gain":0.7},{"name":"laugh","at":2.0,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"Bruno's Pogba shuffle run-up...\nRoefs saves it. 1-0 stays.","motion":"zoomin","sfx":[{"name":"drumroll","at":0.2,"gain":0.6},{"name":"trombone","at":3.5,"gain":0.7},{"name":"sob","at":4.2,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"67': Bruno makes up for it\nMan Utd 2-0, back-to-back wins","motion":"climb","sfx":[{"name":"cheer","at":0.3,"gain":0.7},{"name":"pops","at":1.0,"gain":0.6},{"name":"horn","at":3.0,"gain":0.5}]}],
+"end_card":{"title":"StashBaller","sub":"Man Utd 2-0 Sunderland","dur":2.5,"color":[200,20,30]},
+"groove":{"start":0.2,"end":22,"bpm":120}}
