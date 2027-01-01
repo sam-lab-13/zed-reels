@@ -1,0 +1,8 @@
+{"name":"2027-01-01_liverpool_villa_5_2","frames_dir":"assets/frames/2027-01-01","watermark":"StashBaller",
+"scenes":[
+{"img":"s1","dur":5.5,"caption":"Villa 2-0 up vs Liverpool\nVilla Park, plenty of smiles","motion":"zoomin","sfx":[{"name":"cheer","at":0.3,"gain":0.6}]},
+{"img":"s2","dur":5.5,"caption":"40': Mings sent off\nReckless challenge. Red card.","motion":"punch","sfx":[{"name":"sting","at":0.3,"gain":0.7},{"name":"surprised","at":0.6,"gain":0.6}]},
+{"img":"s3","dur":6,"caption":"Liverpool score FIVE\nChiesa nets first PL goal in a year","motion":"climb","sfx":[{"name":"roar","at":0.3,"gain":0.6},{"name":"cheer","at":2,"gain":0.6}]},
+{"img":"s4","dur":6,"caption":"Villa 2-5 Liverpool\nFrom 2-0 up to 5-2 down","motion":"drop","sfx":[{"name":"trombone","at":0.4,"gain":0.7},{"name":"sob","at":2.5,"gain":0.6}]}],
+"groove":{"start":0.2,"end":22,"bpm":120},
+"end_card":{"title":"StashBaller","sub":"Villa 2-5 Liverpool","dur":2.5,"color":[200,20,30]}}
